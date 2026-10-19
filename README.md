@@ -4,7 +4,7 @@ App Shiny para explorar los **reclamos ciudadanos ante la Intendencia de Montevi
 con datos oficiales del **Sistema Único de Reclamos (SUR)**. 1,7 millones de
 reclamos, de 2010 al último mes cerrado.
 
-🔗 **App en vivo:** https://emilianogonzalez.shinyapps.io/reclamos-montevideo/
+🔗 **App en vivo:** https://emilianogonlas-reclamos-montevideo.share.connect.posit.cloud/
 
 ![Reclamos por CCZ, cambiando de área](docs/img/mapa_ccz.gif)
 
@@ -103,7 +103,7 @@ shiny::runApp()     # desde la raíz del proyecto
 
 ```bash
 Rscript scripts/01_preparar_datos.R   # sólo si cambiaron los datos crudos
-Rscript scripts/deploy.R              # publica en shinyapps.io
+Rscript scripts/deploy_cloud.R        # publica en Posit Connect Cloud
 ```
 
 ## Estructura
@@ -112,7 +112,7 @@ Rscript scripts/deploy.R              # publica en shinyapps.io
 app.R                  UI + server (navbar de 4 secciones)
 global.R               carga el parquet y la geometría al iniciar
 R/                     módulos: mapa, tipos, tiempos, explorador
-scripts/               01 crudo → parquet + unión espacial · deploy
+scripts/               01 crudo → parquet + unión espacial · GIF · deploy (Connect Cloud)
 data/raw/               reclamos.csv (no versionado) y metadata.txt de la fuente
 data/shp/               shapefiles oficiales de CCZ y Municipios (EPSG:32721)
 data/app/               lo que carga y despliega la app

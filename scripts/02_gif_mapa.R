@@ -105,7 +105,7 @@ png_frame <- function(v, archivo) {
   segments(70, 1272, 1010, 1272, col = "#1C2A3E", lwd = 1.2)
   text(70, 1302, "Fuente: Intendencia de Montevideo · Sistema Único de Reclamos",
        col = MUTED, cex = 1.12, adj = 0)
-  text(70, 1332, "emilianogonzalez.shinyapps.io/reclamos-montevideo", col = "#5E84B8",
+  text(70, 1332, "emilianogonlas-reclamos-montevideo.share.connect.posit.cloud", col = "#5E84B8",
        cex = 1.12, adj = 0)
   par(op); dev.off()
 }
