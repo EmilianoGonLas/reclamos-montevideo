@@ -21,6 +21,6 @@ rsconnect::deployApp(
     "data/app/reclamos.parquet", "data/app/ccz.rds", "data/app/municipios.rds"
   ),
   appName = "reclamos-montevideo", appTitle = "Reclamos ciudadanos de Montevideo",
-  account = "emilianogonlas", server = "connect.posit.cloud",
+  account = "emilianogonlas-lab", server = "connect.posit.cloud",
   forceUpdate = TRUE, launch.browser = FALSE
 )

@@ -4,7 +4,7 @@ App Shiny para explorar los **reclamos ciudadanos ante la Intendencia de Montevi
 con datos oficiales del **Sistema Único de Reclamos (SUR)**. 1,7 millones de
 reclamos, de 2010 al último mes cerrado.
 
-🔗 **App en vivo:** https://emilianogonlas-reclamos-montevideo.share.connect.posit.cloud/
+🔗 **App en vivo:** https://01a28f0b-ed19-0801-daa1-cdadd398a883.share.connect.posit.cloud/
 
 ![Reclamos por CCZ, cambiando de área](docs/img/mapa_ccz.gif)
 
